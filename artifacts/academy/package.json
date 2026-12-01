@@ -9,6 +9,7 @@
     "build": "vite build --config vite.config.ts",
     "serve": "vite preview --config vite.config.ts --host 0.0.0.0",
     "test": "vitest run",
+    "desktop:smoke:windows": "node scripts/smoke-windows-installer.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "validate-event-registry": "pnpm exec tsx scripts/validate-event-registry.ts"
   },
